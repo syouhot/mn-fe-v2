@@ -1,0 +1,222 @@
+.u-page-container {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 67.5rem;
+    width: 100%;
+}
+.text-primary {
+    color: #65B400;
+}
+
+.text-color1 {
+    color: #000;
+}
+.text-color2 {
+    color: rgba(0,0,0,.5);
+}
+.text-color3 {
+    color: rgba(0,0,0,.3)
+}
+u-tag-com {
+    font-family: Outfit, sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1;
+    line-height: 1rem;
+    letter-spacing: 0em;
+    border-radius: .125rem;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: -webkit-inline-flex;
+    display: inline-flex
+;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
+    height: 1.25rem;
+    padding-left: .625rem;
+    padding-right: .625rem;
+    white-space: nowrap;
+}
+.u-tag-com__outlined {
+    border: 1px solid #DADCE0;
+}
+
+.u-h3 {
+    font-family: Outfit, sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1;
+    line-height: 1.5rem;
+    letter-spacing: 0em;
+}
+.u-h4 {
+    font-family: Outfit, sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1;
+    line-height: 1.25rem;
+    letter-spacing: 0em;
+}
+
+.u-h6 {
+    font-family: Outfit, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1;
+    line-height: 1.25rem;
+    letter-spacing: 0em;
+}
+.u-h7 {
+    font-family: Outfit, sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1;
+    line-height: 1rem;
+    letter-spacing: 0em;
+}
+
+.h-10\.75rem {
+    height: 10.75rem;
+}
+.u-lazy-image-placeholder {
+    background-color: rgba(0, 0, 0, .3);
+    display: inline-block;
+    overflow: hidden;
+}
+
+.u-num2 {
+    font-family: Outfit, sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1;
+    line-height: 1rem;
+    letter-spacing: 0em;
+}
+.grid-rows-\[180px\,180px\,180px\,180px\] {
+    grid-template-rows: 180px 180px 180px 180px;
+}
+.grid-cols-\[279px\,136px\,143px\,138px\,141px\,276px\] {
+    grid-template-columns: 279px 136px 143px 138px 141px 276px;
+}
+._title36_177m7_1 {
+    font-weight: 700;
+    font-size: 2.25rem;
+}
+._title24_177m7_18 {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+.pt-54px {
+    padding-top: 54px;
+}
+.pl-48px {
+    padding-left: 48px;
+}
+.pt-52px {
+    padding-top: 52px;
+}
+.pl-32px {
+    padding-left: 32px;
+}
+.pt-32px {
+    padding-top: 32px;
+}
+.pl-36px {
+    padding-left: 36px;
+}
+.pt-36px {
+    padding-top: 36px;
+}
+.pl-32px {
+    padding-left: 32px;
+}
+.max-w-1120px {
+    max-width: 1120px;
+}
+.flex-wrap {
+    -ms-flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    flex-wrap: wrap;
+}
+._undefined-back-pulse_7tlwv_65 {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: middle;
+    box-shadow: 0 0 1px #0000;
+    transform: perspective(1px) translateZ(0);
+    transition-duration: .5s;
+    transition-property: color, background-color;
+}
+._hoverBox_o436y_1 {
+    color: #111;
+    border: 1px solid rgb(102 102 102 / 40%);
+}
+.w-556px {
+    width: 556px;
+}
+.pl-48px {
+    padding-left: 48px;
+}
+.h-400px {
+    height: 400px;
+}
+.text-20px {
+    font-size: 20px;
+    line-height: 1;
+}
+.text-left {
+    text-align: left;
+}
+.mt-24px {
+    margin-top: 24px;
+}
+.mb-4 {
+    margin-bottom: 1rem;
+}
+.primary-tcolor {
+    color: #65B400;
+}
+.text-24px {
+    font-size: 24px;
+    line-height: 1;
+}
+.mr-20 {
+    margin-right: 5rem;
+}
+.mt-4 {
+    margin-top: 1rem;
+}
+.leading-normal {
+    line-height: 1.5;
+}
+.text-40px {
+    font-size: 40px;
+    line-height: 1;
+}
+.font-bold {
+    font-weight: 700;
+}
+.w-886px {
+    width: 886px;
+}
+.px-6 {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+.n-card.n-card--bordered {
+    border: 1px solid #DADCE0;
+}
+.n-card > .n-card__content, .n-card > .n-card__footer {
+    box-sizing: border-box;
+    padding: 24px;
+    font-size: 14px;
+}
+.n-card > .n-card-header {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    padding: 24px;
+}

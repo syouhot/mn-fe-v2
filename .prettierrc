@@ -1,0 +1,24 @@
+{
+    "printWidth": 100,
+    "tabWidth": 4,
+    "arrowParens": "always",
+    "singleQuote": true,
+    "jsxSingleQuote": true,
+    "jsxBracketSameLine": false,
+    "trailingComma": "es5",
+    "semi": true,
+    "braceStyle": "collapse,preserve-inline",
+    "excludes": ["node_modules/*"],
+    "plugins": [],
+    "tailwindConfig": "./tailwind.config.js",
+    "tailwindFunctions": ["classNames"],
+    "overrides": [
+        {
+            "files": "*.scss",
+            "options": {
+                "singleQuote": false,
+                "proseWrap": "never"
+            }
+        }
+    ]
+}
